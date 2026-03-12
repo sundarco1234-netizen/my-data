@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Madhavaraj | Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#f4f6fb;
+color:#333;
+line-height:1.6;
+}
+
+header{
+background:linear-gradient(135deg,#1e3c72,#2a5298);
+color:white;
+padding:40px 20px;
+text-align:center;
+}
+
+header h1{
+font-size:40px;
+letter-spacing:2px;
+}
+
+header p{
+margin-top:10px;
+font-size:18px;
+opacity:0.9;
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+margin:20px 0;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+h2{
+color:#2a5298;
+margin-bottom:10px;
+border-bottom:2px solid #eee;
+padding-bottom:5px;
+}
+
+ul{
+padding-left:20px;
+}
+
+.contact{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+}
+
+.footer{
+text-align:center;
+padding:20px;
+background:#2a5298;
+color:white;
+margin-top:30px;
+}
+
+.btn{
+display:inline-block;
+padding:10px 20px;
+background:#2a5298;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+margin-top:10px;
+}
+
+.btn:hover{
+background:#1e3c72;
+}
+
+@media(max-width:700px){
+.contact{
+grid-template-columns:1fr;
+}
+header h1{
+font-size:28px;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Madhavaraj</h1>
+<p>MERN Stack Developer | Data Analytics | AI / ML Enthusiast</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>About Me</h2>
+<p>
+I am Madhavaraj from Salem, Tamil Nadu. I am a passionate MERN Stack Web Developer
+with knowledge in Data Analytics and Artificial Intelligence / Machine Learning.
+I enjoy building modern web applications and solving real world problems using technology.
+</p>
+</div>
+
+<div class="card">
+<h2>Career Objective</h2>
+<p>
+To become a skilled full stack developer and AI engineer by applying my knowledge
+in MERN Stack, Data Analytics and Machine Learning to create innovative and useful applications.
+</p>
+</div>
+
+<div class="card">
+<h2>Education</h2>
+<ul>
+<li>SSLC – State Board – 64.5%</li>
+<li>HSC – State Board – 74%</li>
+<li>UG – AVS Arts & Science College – 78.9%</li>
+<li>MSc Computer Science – Government Arts College Salem (Autonomous) – Currently Studying</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Achievement</h2>
+<p>
+Honorably delivered India's first Outcome Matrix Web Application as an academic achievement.
+</p>
+</div>
+
+<div class="card">
+<h2>Contact Details</h2>
+
+<div class="contact">
+<p><b>Mobile:</b> 6369799434</p>
+<p><b>Email:</b> madhavaraj45@gmail.com</p>
+
+<p><b>Address:</b></p>
+<p>
+Govindagoundanoor 155/A<br>
+Kanjanaicanpatti (PO)<br>
+Kadayampatti (TK)<br>
+Salem - 636305<br>
+Tamil Nadu, India
+</p>
+</div>
+
+<button class="btn" onclick="showMessage()">Say Hello</button>
+
+</div>
+
+</div>
+
+<div class="footer">
+<p>© 2026 Madhavaraj | Portfolio Website</p>
+</div>
+
+<script>
+
+function showMessage(){
+alert("Hello! Thank you for visiting Madhavaraj's profile website.");
+}
+
+</script>
+
+</body>
+</html>
